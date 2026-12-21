@@ -24,6 +24,7 @@ msbuild MyYahtzee/MyYahtzee/Yahtzee.csproj /t:Rebuild /p:Configuration=Release /
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
+* 0.3.0.3: replaced legacy Blue3 `font16` with `TitanLight16` in the Titan skin XML
 * window 22031923 opens with dice, scorecard and controls in the MediaPortal 1.39 Titan test client
 * package passes release preflight and portable client smoke test
 
