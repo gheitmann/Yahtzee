@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Language name="German" characters="255">
+  <Section name="unmapped">
+    <String id="0" prefix="Mein ">Yahtzee</String>
+    <String id="1">Neues Spiel</String>
+    <String id="2">Spieler:</String>
+    <String id="3">Computer:</String>
+    <String id="4">Sound</String>
+    <String id="5">GAME OVER</String>
+    <String id="6">Spieler</String>
+    <String id="7">Wurf</String>
+    <String id="8">von</String>
+    <String id="9">Würfel !</String>
+    <String id="10">Gib mir einen Tip !</String>
+    <String id="11">Was ist das ?</String>
+    <String id="12">Halten</String>
+    <String id="13">Einer</String>
+    <String id="14">Zweier</String>
+    <String id="15">Dreier</String>
+    <String id="16">Vierer</String>
+    <String id="17">Fünfer</String>
+    <String id="18">Sechser</String>
+    <String id="19">Gesamt oben</String>
+    <String id="20">3er Pasch</String>
+    <String id="21">4er Pasch</String>
+    <String id="22">Full House</String>
+    <String id="23">Kleine Strasse</String>
+    <String id="24">Große Strasse</String>
+    <String id="25">Yahtzee</String>
+    <String id="26">Chance</String>
+    <String id="27">Gesamt</String>
+    <String id="28">Endwert</String>
+    <String id="29">Wähle ein Feld</String> 
+    <String id="30">Modus ändern</String> 
+    <String id="31">Möchten Sie wirklich den Modus</String> 
+    <String id="32">ändern ? Das Spiel wird dann</String> 
+    <String id="33">zurückgesetzt.</String> 
+    <String id="34">Neues Spiel</String> 
+    <String id="35">Möchten Sie wirklich ein</String> 
+    <String id="36">neues Spiel beginnen ?</String> 
+    <String id="37">Beste Kombination:</String> 
+    <String id="38">halte</String>
+    <String id="39">Berechneter Endwert:</String>
+    <String id="40">Bester Eintrag:</String>
+    <String id="41">Sie müssen erst würfeln !</String>
+    <String id="42">Streichen</String> 
+    <String id="43">Möchten Sie wirklich</String> 
+    <String id="44">dieses Feld streichen ?</String> 
+    <String id="50">Yahtzee ist ein populäres Spiel. Das Ziel ist es, die meisten Punkte mit 5 Würfel zu machen. Jede Runde darf man 3 mal würfeln. Ein Spiel hat 13 Runden und jede Runde muss ein Kombination eingetragen werden. Wurde ein Kombination benutzt, ist sie nicht mehr verfügbar.
+
+Viel Glück,
+Mark König (kroko) 2009</String>
+  </Section>
+</Language>

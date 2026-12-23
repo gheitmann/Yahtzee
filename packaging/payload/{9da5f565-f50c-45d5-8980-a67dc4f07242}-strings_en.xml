@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="English" characters="255">
+  <Section name="unmapped">
+    <String id="0" prefix="My ">Yahtzee</String>
+    <String id="1">New Game</String>
+    <String id="2">Player:</String>
+    <String id="3">Computer:</String>
+    <String id="4">Sounds</String>
+    <String id="5">GAME OVER</String>
+    <String id="6">Player</String>
+    <String id="7">Dice</String>
+    <String id="8">from</String>
+    <String id="9">Dice !</String>
+    <String id="10">Give me a hint !</String>
+    <String id="11">What's this ?</String>
+    <String id="12">Hold</String>
+    <String id="13">Aces</String>
+    <String id="14">Twos</String>
+    <String id="15">Threes</String>
+    <String id="16">Fours</String>
+    <String id="17">Fives</String>
+    <String id="18">Sixes</String>
+    <String id="19">Upper total</String>
+    <String id="20">Three-Of-A-Kind</String>
+    <String id="21">Four-Of-A-Kind</String>
+    <String id="22">Full House</String>
+    <String id="23">Small Straight</String>
+    <String id="24">Large Straight</String>
+    <String id="25">Yahtzee</String>
+    <String id="26">Chance</String>
+    <String id="27">Total</String>
+    <String id="28">Forecast</String>
+    <String id="29">Select a field</String>
+    <String id="30">Change Mode</String> 
+    <String id="31">Do you really want to change the</String> 
+    <String id="32">mode of the game ? The game will</String> 
+    <String id="33">be restarted.</String> 
+    <String id="34">New Game</String> 
+    <String id="35">Do you really want to start</String> 
+    <String id="36">a new game ?</String> 
+    <String id="37">Best combination:</String> 
+    <String id="38">hold</String>
+    <String id="39">Calculated final score:</String>
+    <String id="40">Best selection:</String> 
+    <String id="41">You need to dice first !</String> 
+    <String id="42">Discard</String> 
+    <String id="43">Do you really want to</String> 
+    <String id="44">discard this field ?</String> 
+
+    <String id="50">Yahtzee is a popular game. The goal of the game is to score most point by rolling five dice. Every turn you can dice 3 times. A game has 13 rounds and every round you have to choose a comination. Once a combination is used, you cannot use this one again.
+
+Good luck.
+kroko 2009</String>
+  </Section>
+</Language>

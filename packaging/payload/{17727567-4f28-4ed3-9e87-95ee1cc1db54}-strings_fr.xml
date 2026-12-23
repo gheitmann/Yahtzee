@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="French" characters="255">
+  <Section name="unmapped">
+    <String id="0" prefix="Mon ">Yahtzee</String>
+    <String id="1">Nouvelle partie</String>
+    <String id="2">Joueur:</String>
+    <String id="3">Ordinateur:</String>
+    <String id="4">Sons</String>
+    <String id="5">GAME OVER</String>
+    <String id="6">Joueur</String>
+    <String id="7">Dés</String>
+    <String id="8">de</String>
+    <String id="9">Dés !</String>
+    <String id="10">Donnez-moi un indice !</String>
+    <String id="11">Qu'est-ce que ?</String>
+    <String id="12">Tenir</String>
+    <String id="13">As</String>
+    <String id="14">Deux</String>
+    <String id="15">Trois</String>
+    <String id="16">Quatre</String>
+    <String id="17">Cinq</String>
+    <String id="18">Six</String>
+    <String id="19">Sous-total</String>
+    <String id="20">Brelan</String>
+    <String id="21">Carré</String>
+    <String id="22">Full</String>
+    <String id="23">Petite suite</String>
+    <String id="24">Grande suite</String>
+    <String id="25">Yahtzee</String>
+    <String id="26">Chance</String>
+    <String id="27">Total</String>
+    <String id="28">Prévisions</String>
+    <String id="29">Sélectionnez un champ</String>
+    <String id="30">Changer le mode</String> 
+    <String id="31">Voulez-vous vraiment changer le</String> 
+    <String id="32">mode du jeu ? Le jeu</String> 
+    <String id="33">sera redémarré.</String> 
+    <String id="34">Nouvelle partie</String> 
+    <String id="35">Voulez-vous vraiment commencer</String> 
+    <String id="36">une nouvelle partie ?</String> 
+    <String id="37">Meilleure combinaison:</String> 
+    <String id="38">tenir</String>
+    <String id="39">Score final calculé:</String>
+    <String id="40">Meilleure sélection:</String> 
+    <String id="41">Vous avez besoin de lancer les dés !</String> 
+    <String id="42">Se defausser</String> 
+    <String id="43">Voulez-vous vraiment</String> 
+    <String id="44">supprimer ce domaine ?</String> 
+    <String id="50">Yahtzee est un jeu populaire. Le but du jeu est de faire le plus de point avec cinq dés. Chaque tour, vous lancez les dés 3 fois. Un jeu se joue en 13 tours et à chaque tour vous devez choisir une combinaison. Une fois cette combinaison utilisée, vous ne pouvez plus utiliser celle-ci.
+
+Bonne chance.
+kroko 2009</String>
+  </Section>
+</Language>
