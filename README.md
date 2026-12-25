@@ -7,8 +7,11 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/Yahtzee.mpe1` - install it from MediaPortal Configuration via
-*Extensions -> File -> Install package*.
+Ready-made package: `dist/Yahtzee-0.3.2.0.mpe1` - install it from MediaPortal
+Configuration via *Extensions -> File -> Install package*. The package installs
+only `Plugins\Windows\Yahtzee.dll`, `Yahtzee.dat` and the three language files;
+the `MyYahtzee.xml` layout is maintained by the MediaPortal 1.39 skins (Titan,
+DefaultWideHD and the other maintained skins).
 
 ## Building
 
@@ -24,6 +27,8 @@ msbuild MyYahtzee/MyYahtzee/Yahtzee.csproj /t:Rebuild /p:Configuration=Release /
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
+* 0.3.2.0: package cleanup - all `%Skin%` files removed; the package ships only
+  the plugin DLL, `Yahtzee.dat` and language files, the skins own `MyYahtzee.xml`
 * 0.3.0.3: replaced legacy Blue3 `font16` with `TitanLight16` in the Titan skin XML
 * window 22031923 opens with dice, scorecard and controls in the MediaPortal 1.39 Titan test client
 * package passes release preflight and portable client smoke test
